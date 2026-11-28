@@ -71,7 +71,7 @@ class ShortcutOpenAPISchema(OpenAPISchema[ResponseKey]):
 
     @override
     def get_unresolved_schema(self, key: ResponseKey) -> dict[str, t.Any]:
-        return get_in(  # ty: ignore[invalid-return-type]
+        return get_in(
             keys=(
                 "paths",
                 key.path,
@@ -106,7 +106,7 @@ class ShortcutStream(RESTStream[None]):
 
     url_base = "https://api.app.shortcut.com"
     records_jsonpath = "$[*]"
-    primary_keys: t.ClassVar[list[str]] = ["id"]
+    primary_keys: list[str] | tuple[str, ...] = ("id",)
     schema: t.ClassVar[ShortcutSchema] = ShortcutSchema(ShortcutOpenAPISchema(SPEC))
 
     # Abstract fields
