@@ -14,7 +14,7 @@ import pathlib
 import urllib.request
 
 OPENAPI_URL = "https://developer.shortcut.com/api/rest/v3/shortcut.swagger.json"
-PATH = "tap_shortcut/openapi.json"
+PATH = "src/tap_shortcut/openapi.json"
 
 
 def main() -> None:

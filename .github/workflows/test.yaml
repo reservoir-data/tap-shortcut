@@ -23,12 +23,6 @@ jobs:
       pull-requests: read
     with:
       lint-args: -m check
-      runtime-paths: |
-        tap_shortcut/**
-        tests/**
-        pyproject.toml
-        uv.lock
-        .github/workflows/**
     secrets:
       test-env: |
         TAP_SHORTCUT_TOKEN=${{ secrets.TAP_SHORTCUT_TOKEN }}
