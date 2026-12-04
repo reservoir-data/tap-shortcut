@@ -86,9 +86,6 @@ ignore = [
   "missing-trailing-comma",
   "single-line-implicit-string-concatenation",
 ]
-per-file-ignores."noxfile.py" = [
-  "ANN",
-]
 per-file-ignores."tests/*" = [
   "assert",
   "missing-return-type-undocumented-public-function",
