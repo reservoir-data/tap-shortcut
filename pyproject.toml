@@ -28,7 +28,7 @@ dynamic = [
 ]
 dependencies = [
   "singer-sdk~=0.55.0a1",
-  "toolz==1.1",
+  "toolz==1.2",
 ]
 [[project.maintainers]]
 name = "Edgar Ramírez-Mondragón"
