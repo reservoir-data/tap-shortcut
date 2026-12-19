@@ -91,8 +91,8 @@ class ShortcutSchema(StreamSchema[ResponseKey]):
     @override
     def get_stream_schema(
         self,
-        stream: ShortcutStream,  # type: ignore[override]
-        stream_class: type[ShortcutStream],  # type: ignore[override]
+        stream: ShortcutStream,  # mypy: ignore[override]
+        stream_class: type[ShortcutStream],  # mypy: ignore[override]
     ) -> dict[str, t.Any]:
         key = ResponseKey(stream.path, stream.http_method)
         schema = handle_x_nullable(self.schema_source.fetch_schema(key))

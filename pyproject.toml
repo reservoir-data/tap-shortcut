@@ -55,9 +55,9 @@ testing = [
   "syrupy>=5",
 ]
 typing = [
-  "mypy>=2.1",
+  "mypy>=2.5",
   "toolz-stubs>=0.4",
-  "ty>=0.0.50",
+  "ty>=1.5",
   { include-group = "testing" },
 ]
 
@@ -71,7 +71,7 @@ prerelease = "allow"
 preview = true
 
 [tool.ruff]
-required-version = ">=0.17"
+required-version = ">=0.17.8"
 line-length = 88
 src = [
   "src",
